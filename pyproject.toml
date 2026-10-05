@@ -1,0 +1,13 @@
+[project]
+name = "bookroom-kod"
+version = "2.2.0"
+description = "BookRoom: kod szkoleniowy do kursu AI w testowaniu oprogramowania (Quality Island)"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
