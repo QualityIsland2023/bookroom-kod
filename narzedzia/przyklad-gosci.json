@@ -1,0 +1,9 @@
+[
+  {"imie": "Marta", "nazwisko": "Lis", "data_urodzenia": "1990-05-17", "plec": "K", "pesel": "90051703120",
+   "telefon": "501200300", "email": "marta.lis@mewa-demo.example", "kod_pocztowy": "00-622", "kraj": "PL"},
+  {"imie": "Kacper", "nazwisko": "Zawada", "data_urodzenia": "2010-03-15", "plec": "M", "pesel": "10231520497",
+   "telefon": "602111222", "email": null, "kod_pocztowy": null, "kraj": "PL",
+   "opiekun": {"imie": "Iwona", "nazwisko": "Zawada", "telefon": "602111223"}},
+  {"imie": "Adam", "nazwisko": "Sowa", "data_urodzenia": "1979-11-30", "plec": "M", "pesel": "7911300875",
+   "telefon": "509777888", "email": "adam.sowa@suntrack-demo.example", "kod_pocztowy": "02-001", "kraj": "PL"}
+]

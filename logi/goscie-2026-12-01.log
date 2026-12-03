@@ -1,0 +1,68 @@
+2026-12-01T09:02:13.212Z INFO  [api] GET /api/v1/goscie/G-2031 -> 200 (61 ms) correlationId=c-90cb0001 user=james.carter@bookroom.example ip=10.44.1.29
+2026-12-01T09:02:14.650Z INFO  [api] POST /api/v1/goscie przyjęto żądanie correlationId=c-ba510002 user=piotr.wrona@bookroom.example ip=10.20.4.33
+2026-12-01T09:02:14.661Z INFO  [goscie] Zapisano gościa G-2101 dokument=*** status=aktywny correlationId=c-ba510002 user=piotr.wrona@bookroom.example ip=10.20.4.33
+2026-12-01T09:02:14.664Z INFO  [api] POST /api/v1/goscie -> 201 (63 ms) correlationId=c-ba510002 user=piotr.wrona@bookroom.example ip=10.20.4.33
+2026-12-01T09:02:16.231Z INFO  [wizyty] Zaproszenie W-3101 gosc=G-2093 rezerwacja=R-1002 status=zaproszony correlationId=c-eb210003 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:16.235Z INFO  [api] POST /api/v1/wizyty -> 201 (77 ms) correlationId=c-eb210003 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:17.055Z INFO  [wizyty] Przepustka dla W-3101 gosc=G-2093 kod=BR-PJ*** status=przepustka correlationId=c-bd700004 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:17.059Z INFO  [api] POST /api/v1/wizyty/W-3101/przepustka -> 200 (68 ms) correlationId=c-bd700004 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:18.566Z INFO  [wizyty] Zgłoszenie wejścia W-3101 status=oczekuje_recepcji correlationId=c-bd670005 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:18.573Z INFO  [recepcja] Wysłano zdarzenie wejscie wizyta=W-3101 do systemu recepcji proba=1 correlationId=c-bd670005 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:18.576Z INFO  [api] POST /api/v1/wizyty/W-3101/wejscie -> 202 (138 ms) correlationId=c-bd670005 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:20.912Z INFO  [recepcja] Potwierdzenie wejścia wizyta=W-3101 czas_odpowiedzi=8501 ms status=w_biurze correlationId=c-bd670005 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:23.294Z INFO  [wizyty] Zgłoszenie wyjścia W-3101 status=zakonczona correlationId=c-6f140006 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:23.298Z INFO  [api] POST /api/v1/wizyty/W-3101/wyjscie -> 200 (117 ms) correlationId=c-6f140006 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:25.729Z INFO  [api] GET /api/v1/goscie/G-2064 -> 200 (37 ms) correlationId=c-3b110007 user=piotr.wrona@bookroom.example ip=10.20.4.33
+2026-12-01T09:02:25.882Z INFO  [api] POST /api/v1/goscie przyjęto żądanie correlationId=c-125e0008 user=piotr.wrona@bookroom.example ip=10.20.4.33
+2026-12-01T09:02:25.888Z WARN  [walidacja] Odrzucono: Pole nazwisko zawiera niedozwolone znaki albo jest za krótkie correlationId=c-125e0008 user=piotr.wrona@bookroom.example ip=10.20.4.33
+2026-12-01T09:02:25.891Z WARN  [api] POST /api/v1/goscie -> 422 (139 ms) correlationId=c-125e0008 user=piotr.wrona@bookroom.example ip=10.20.4.33
+2026-12-01T09:02:27.552Z INFO  [wizyty] Zaproszenie W-3102 gosc=G-2060 rezerwacja=R-1054 status=zaproszony correlationId=c-57790009 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:27.556Z INFO  [api] POST /api/v1/wizyty -> 201 (127 ms) correlationId=c-57790009 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:28.339Z INFO  [api] GET /api/v1/rezerwacje -> 200 (67 ms) correlationId=c-273c0010 user=tomek.lis@bookroom.example ip=10.20.4.90
+2026-12-01T09:02:30.056Z INFO  [api] GET /api/v1/goscie?status=aktywny -> 200 (125 ms) correlationId=c-29860011 user=piotr.wrona@bookroom.example ip=10.20.4.33
+2026-12-01T09:02:31.606Z INFO  [wizyty] Przepustka dla W-3102 gosc=G-2060 kod=BR-33*** status=przepustka correlationId=c-c4940012 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:31.610Z INFO  [api] POST /api/v1/wizyty/W-3102/przepustka -> 200 (63 ms) correlationId=c-c4940012 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:32.689Z INFO  [wizyty] Zgłoszenie wejścia W-3102 status=oczekuje_recepcji correlationId=c-e10f0013 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:32.696Z INFO  [recepcja] Wysłano zdarzenie wejscie wizyta=W-3102 do systemu recepcji proba=1 correlationId=c-e10f0013 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:32.699Z INFO  [api] POST /api/v1/wizyty/W-3102/wejscie -> 202 (52 ms) correlationId=c-e10f0013 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:37.694Z INFO  [recepcja] Potwierdzenie wejścia wizyta=W-3102 czas_odpowiedzi=2311 ms status=w_biurze correlationId=c-e10f0013 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:38.087Z INFO  [api] GET /api/v1/goscie?status=aktywny -> 200 (70 ms) correlationId=c-f5b20014 user=anna.nowicka@bookroom.example ip=10.20.4.17
+2026-12-01T09:02:40.369Z INFO  [api] GET /api/v1/goscie?status=aktywny -> 200 (103 ms) correlationId=c-87380015 user=anna.nowicka@bookroom.example ip=10.20.4.17
+2026-12-01T09:02:41.827Z INFO  [api] GET /api/v1/goscie?status=aktywny -> 200 (96 ms) correlationId=c-33b20016 user=anna.nowicka@bookroom.example ip=10.20.4.17
+2026-12-01T09:02:43.058Z INFO  [wizyty] Zgłoszenie wyjścia W-3102 status=zakonczona correlationId=c-ab910017 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:43.062Z INFO  [api] POST /api/v1/wizyty/W-3102/wyjscie -> 200 (73 ms) correlationId=c-ab910017 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:43.285Z INFO  [wizyty] Zaproszenie W-3103 gosc=G-2082 rezerwacja=R-1017 status=zaproszony correlationId=c-26320018 user=tomek.lis@bookroom.example ip=10.20.4.90
+2026-12-01T09:02:43.289Z INFO  [api] POST /api/v1/wizyty -> 201 (132 ms) correlationId=c-26320018 user=tomek.lis@bookroom.example ip=10.20.4.90
+2026-12-01T09:02:45.000Z INFO  [api] GET /api/v1/goscie -> 200 (99 ms) correlationId=c-64140019 user=james.carter@bookroom.example ip=10.44.1.29
+2026-12-01T09:02:47.159Z INFO  [api] GET /api/v1/goscie?status=aktywny -> 200 (34 ms) correlationId=c-2e6f0020 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:02:48.285Z INFO  [wizyty] Przepustka dla W-3103 gosc=G-2082 kod=BR-AJ*** status=przepustka correlationId=c-68d00021 user=tomek.lis@bookroom.example ip=10.20.4.90
+2026-12-01T09:02:48.289Z INFO  [api] POST /api/v1/wizyty/W-3103/przepustka -> 200 (109 ms) correlationId=c-68d00021 user=tomek.lis@bookroom.example ip=10.20.4.90
+2026-12-01T09:02:49.949Z INFO  [wizyty] Zgłoszenie wejścia W-3103 status=oczekuje_recepcji correlationId=c-41420022 user=tomek.lis@bookroom.example ip=10.20.4.90
+2026-12-01T09:02:49.956Z INFO  [recepcja] Wysłano zdarzenie wejscie wizyta=W-3103 do systemu recepcji proba=1 correlationId=c-41420022 user=tomek.lis@bookroom.example ip=10.20.4.90
+2026-12-01T09:02:49.959Z INFO  [api] POST /api/v1/wizyty/W-3103/wejscie -> 202 (50 ms) correlationId=c-41420022 user=tomek.lis@bookroom.example ip=10.20.4.90
+2026-12-01T09:02:51.763Z INFO  [api] GET /api/v1/goscie -> 200 (125 ms) correlationId=c-db520023 user=anna.nowicka@bookroom.example ip=10.20.4.17
+2026-12-01T09:03:21.763Z WARN  [recepcja] Brak odpowiedzi systemu recepcji po 30000 ms wizyta=W-3103 proba=1 correlationId=c-41420022 user=tomek.lis@bookroom.example ip=10.20.4.90
+2026-12-01T09:03:21.775Z INFO  [recepcja] Wysłano zdarzenie wejscie wizyta=W-3103 do systemu recepcji proba=2 correlationId=c-41420022 user=tomek.lis@bookroom.example ip=10.20.4.90
+2026-12-01T09:03:51.775Z WARN  [recepcja] Brak odpowiedzi systemu recepcji po 30000 ms wizyta=W-3103 proba=2 correlationId=c-41420022 user=tomek.lis@bookroom.example ip=10.20.4.90
+2026-12-01T09:03:51.787Z INFO  [recepcja] Wysłano zdarzenie wejscie wizyta=W-3103 do systemu recepcji proba=3 correlationId=c-41420022 user=tomek.lis@bookroom.example ip=10.20.4.90
+2026-12-01T09:04:21.787Z WARN  [recepcja] Brak odpowiedzi systemu recepcji po 30000 ms wizyta=W-3103 proba=3 correlationId=c-41420022 user=tomek.lis@bookroom.example ip=10.20.4.90
+2026-12-01T09:04:21.792Z ERROR [recepcja] Porzucono zdarzenie wejscie wizyta=W-3103 po 3 próbach, status wizyty bez zmian (oczekuje_recepcji) correlationId=c-41420022 user=tomek.lis@bookroom.example ip=10.20.4.90
+2026-12-01T09:04:22.592Z ERROR [api] GET /api/v1/wizyty/W-3103 -> 504 (30002 ms) correlationId=c-41420022 user=tomek.lis@bookroom.example ip=10.20.4.90
+2026-12-01T09:04:25.099Z INFO  [api] GET /api/v1/wizyty -> 200 (103 ms) correlationId=c-0c0c0024 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:04:27.533Z INFO  [api] POST /api/v1/goscie przyjęto żądanie correlationId=c-15c20025 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:04:27.544Z INFO  [goscie] Zapisano gościa G-2102 dokument=*** status=aktywny correlationId=c-15c20025 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:04:27.547Z INFO  [api] POST /api/v1/goscie -> 201 (40 ms) correlationId=c-15c20025 user=marta.zielinska@bookroom.example ip=10.20.5.8
+2026-12-01T09:04:28.209Z INFO  [wizyty] Zaproszenie W-3104 gosc=G-2041 rezerwacja=R-1018 status=zaproszony correlationId=c-c3640026 user=james.carter@bookroom.example ip=10.44.1.29
+2026-12-01T09:04:28.213Z INFO  [api] POST /api/v1/wizyty -> 201 (30 ms) correlationId=c-c3640026 user=james.carter@bookroom.example ip=10.44.1.29
+2026-12-01T09:04:30.089Z INFO  [wizyty] Przepustka dla W-3104 gosc=G-2041 kod=BR-2W*** status=przepustka correlationId=c-e0a60027 user=james.carter@bookroom.example ip=10.44.1.29
+2026-12-01T09:04:30.093Z INFO  [api] POST /api/v1/wizyty/W-3104/przepustka -> 200 (88 ms) correlationId=c-e0a60027 user=james.carter@bookroom.example ip=10.44.1.29
+2026-12-01T09:04:32.413Z INFO  [wizyty] Zgłoszenie wejścia W-3104 status=oczekuje_recepcji correlationId=c-7d130028 user=james.carter@bookroom.example ip=10.44.1.29
+2026-12-01T09:04:32.420Z INFO  [recepcja] Wysłano zdarzenie wejscie wizyta=W-3104 do systemu recepcji proba=1 correlationId=c-7d130028 user=james.carter@bookroom.example ip=10.44.1.29
+2026-12-01T09:04:32.423Z INFO  [api] POST /api/v1/wizyty/W-3104/wejscie -> 202 (140 ms) correlationId=c-7d130028 user=james.carter@bookroom.example ip=10.44.1.29
+2026-12-01T09:04:35.930Z INFO  [recepcja] Potwierdzenie wejścia wizyta=W-3104 czas_odpowiedzi=6168 ms status=w_biurze correlationId=c-7d130028 user=james.carter@bookroom.example ip=10.44.1.29
+2026-12-01T09:04:36.193Z INFO  [api] GET /api/v1/goscie -> 200 (115 ms) correlationId=c-33b30029 user=piotr.wrona@bookroom.example ip=10.20.4.33
+2026-12-01T09:04:38.603Z INFO  [api] GET /api/v1/goscie -> 200 (19 ms) correlationId=c-394f0030 user=james.carter@bookroom.example ip=10.44.1.29
+2026-12-01T09:04:40.967Z INFO  [api] GET /api/v1/wizyty -> 200 (47 ms) correlationId=c-1d5d0031 user=anna.nowicka@bookroom.example ip=10.20.4.17
+2026-12-01T09:04:41.606Z INFO  [wizyty] Zgłoszenie wyjścia W-3104 status=zakonczona correlationId=c-c7ea0032 user=james.carter@bookroom.example ip=10.44.1.29
+2026-12-01T09:04:41.610Z INFO  [api] POST /api/v1/wizyty/W-3104/wyjscie -> 200 (63 ms) correlationId=c-c7ea0032 user=james.carter@bookroom.example ip=10.44.1.29
+2026-12-01T09:04:44.178Z INFO  [api] GET /api/v1/wizyty -> 200 (89 ms) correlationId=c-ffe70033 user=tomek.lis@bookroom.example ip=10.20.4.90
